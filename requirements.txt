@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+scikit-learn>=1.4
+jupyterlab>=4.0
+kiteconnect>=5.0    # only needed for scripts/download_kite_data.py
+python-dotenv>=1.0  # only needed for scripts/download_kite_data.py
